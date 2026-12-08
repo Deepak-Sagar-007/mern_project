@@ -37,11 +37,11 @@ pipeline {
             }
         }
 
-        stage('Build image') {
-            steps {
-                sh 'docker build -t $IMAGE:$IMAGE_TAG .'
-            }
-        }
+      stage('Build image') {
+    steps {
+        sh 'docker build --provenance=false -t $IMAGE:$IMAGE_TAG .'
+    }
+}
 
         stage('Push to ECR') {
             steps {
