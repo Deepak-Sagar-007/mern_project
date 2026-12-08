@@ -3,8 +3,8 @@ pipeline {
 
     environment {
         // ---- Change these three values ----
-        AWS_REGION     = 'ap-south-1'
-        AWS_ACCOUNT_ID = '123456789012'
+        AWS_REGION     = 'ap-southeast-2'
+        AWS_ACCOUNT_ID = '216096906791'
         ECR_REPO       = 'todo-app'
         // -----------------------------------
         ECR_REGISTRY   = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com"
