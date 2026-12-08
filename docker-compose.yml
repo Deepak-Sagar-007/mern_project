@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      MONGO_URI: mongodb://mongo:27017/todos
+    depends_on:
+      - mongo
+    restart: unless-stopped
+  mongo:
+    image: mongo:8
+    volumes:
+      - mongo-data:/data/db
+volumes:
+  mongo-data:
